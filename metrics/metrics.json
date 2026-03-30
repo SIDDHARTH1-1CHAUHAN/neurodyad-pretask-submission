@@ -1,0 +1,256 @@
+{
+  "base_dir": "D:\\gsoc_test_neurodyad",
+  "listener_path": "D:\\gsoc_test_neurodyad\\data\\Neurodyad_Test\\Listener.edf",
+  "speaker_path": "D:\\gsoc_test_neurodyad\\data\\Neurodyad_Test\\Speaker.edf",
+  "reference_channel": "EEG VREF",
+  "shared_windows_seconds": [
+    {
+      "affect": "positive",
+      "listener_start_s": 1.005,
+      "listener_stop_s": 148.778,
+      "speaker_start_s": 0.788,
+      "speaker_stop_s": 148.561,
+      "shared_start_s": 1.005,
+      "shared_stop_s": 148.561,
+      "shared_duration_s": 147.556
+    },
+    {
+      "affect": "negative",
+      "listener_start_s": 149.052,
+      "listener_stop_s": 302.996,
+      "speaker_start_s": 148.835,
+      "speaker_stop_s": 302.996,
+      "shared_start_s": 149.052,
+      "shared_stop_s": 302.996,
+      "shared_duration_s": 153.944
+    }
+  ],
+  "alignment_info": [
+    {
+      "affect": "positive",
+      "listener_samples_before_trim": 36889,
+      "speaker_samples_before_trim": 36889,
+      "shared_samples_after_trim": 36889,
+      "trimmed_to_shared_minimum": false
+    },
+    {
+      "affect": "negative",
+      "listener_samples_before_trim": 38486,
+      "speaker_samples_before_trim": 38486,
+      "shared_samples_after_trim": 38486,
+      "trimmed_to_shared_minimum": false
+    }
+  ],
+  "artifact_status": "ICA was fitted separately for Listener and Speaker. No ICA components were excluded in the final executed run.",
+  "listener_inspection": {
+    "duration_s": 302.996,
+    "sfreq": 250.0,
+    "n_channels_original": 65,
+    "annotation_count": 3,
+    "event_id": {
+      "DIN1": 1
+    }
+  },
+  "speaker_inspection": {
+    "duration_s": 302.996,
+    "sfreq": 250.0,
+    "n_channels_original": 65,
+    "annotation_count": 5,
+    "event_id": {
+      "DIN1": 1,
+      "VBeg": 2,
+      "VEnd": 3
+    }
+  },
+  "main_metrics": {
+    "knn": {
+      "accuracy": 1.0,
+      "n_train": 60300,
+      "n_test": 15075,
+      "n_neighbors": 5
+    },
+    "goodness_of_fit": 0.8170099862168134,
+    "goodness_of_fit_error": null,
+    "class_centroid_distance": 1.9988065958023071
+  },
+  "control_metrics": {
+    "knn": {
+      "accuracy": 0.5045439469320067,
+      "n_train": 60300,
+      "n_test": 15075,
+      "n_neighbors": 5
+    },
+    "goodness_of_fit": -1.125419483225053e-06,
+    "goodness_of_fit_error": null,
+    "class_centroid_distance": 0.00013768672943115234
+  },
+  "matrix_shape": [
+    75375,
+    128
+  ],
+  "zscore_shape": [
+    75375,
+    128
+  ],
+  "label_counts": {
+    "positive": 36889,
+    "negative": 38486
+  },
+  "arrays": {
+    "X_raw_concat": "D:\\gsoc_test_neurodyad\\outputs\\arrays\\X_raw_concat.npy",
+    "X_zscore": "D:\\gsoc_test_neurodyad\\outputs\\arrays\\X_zscore.npy",
+    "labels": "D:\\gsoc_test_neurodyad\\outputs\\arrays\\labels.npy",
+    "labels_shuffled": "D:\\gsoc_test_neurodyad\\outputs\\arrays\\labels_shuffled.npy",
+    "embedding_main": "D:\\gsoc_test_neurodyad\\outputs\\arrays\\embedding_main.npy",
+    "embedding_shuffled": "D:\\gsoc_test_neurodyad\\outputs\\arrays\\embedding_shuffled.npy"
+  },
+  "figures": {
+    "listener_ica_component_summary": "D:\\gsoc_test_neurodyad\\outputs\\figures\\listener_ica_component_summary.png",
+    "speaker_ica_component_summary": "D:\\gsoc_test_neurodyad\\outputs\\figures\\speaker_ica_component_summary.png",
+    "listener_psd_before_after": "D:\\gsoc_test_neurodyad\\outputs\\figures\\listener_psd_before_after_ica.png",
+    "embedding_main_3d": "D:\\gsoc_test_neurodyad\\outputs\\figures\\embedding_main_3d.png",
+    "embedding_shuffled_3d": "D:\\gsoc_test_neurodyad\\outputs\\figures\\embedding_shuffled_3d.png",
+    "cebra_loss_main": "D:\\gsoc_test_neurodyad\\outputs\\figures\\cebra_loss_main.png",
+    "cebra_loss_shuffled": "D:\\gsoc_test_neurodyad\\outputs\\figures\\cebra_loss_shuffled.png"
+  },
+  "ica_component_tables": {
+    "listener_top_components": [
+      {
+        "component": 0,
+        "variance": 0.9999867986798789,
+        "std": 0.999993399318155,
+        "abs_kurtosis": 1005.0180082203007
+      },
+      {
+        "component": 12,
+        "variance": 0.9999867986798737,
+        "std": 0.9999933993181523,
+        "abs_kurtosis": 509.5620149567508
+      },
+      {
+        "component": 4,
+        "variance": 0.9999867986798745,
+        "std": 0.9999933993181528,
+        "abs_kurtosis": 356.9999707148935
+      },
+      {
+        "component": 10,
+        "variance": 0.9999867986798687,
+        "std": 0.9999933993181499,
+        "abs_kurtosis": 324.3638213196078
+      },
+      {
+        "component": 5,
+        "variance": 0.9999867986798582,
+        "std": 0.9999933993181446,
+        "abs_kurtosis": 209.34352559449576
+      },
+      {
+        "component": 11,
+        "variance": 0.9999867986798645,
+        "std": 0.9999933993181478,
+        "abs_kurtosis": 130.33965192011237
+      },
+      {
+        "component": 15,
+        "variance": 0.9999867986798592,
+        "std": 0.9999933993181451,
+        "abs_kurtosis": 62.415492997681085
+      },
+      {
+        "component": 17,
+        "variance": 0.9999867986798587,
+        "std": 0.9999933993181449,
+        "abs_kurtosis": 46.86447783167657
+      },
+      {
+        "component": 16,
+        "variance": 0.99998679867987,
+        "std": 0.9999933993181505,
+        "abs_kurtosis": 42.498866677776576
+      },
+      {
+        "component": 6,
+        "variance": 0.9999867986798678,
+        "std": 0.9999933993181495,
+        "abs_kurtosis": 36.82505028412847
+      }
+    ],
+    "speaker_top_components": [
+      {
+        "component": 0,
+        "variance": 0.999986798679854,
+        "std": 0.9999933993181425,
+        "abs_kurtosis": 965.8833749537847
+      },
+      {
+        "component": 12,
+        "variance": 0.9999867986798695,
+        "std": 0.9999933993181502,
+        "abs_kurtosis": 319.35214243508915
+      },
+      {
+        "component": 13,
+        "variance": 0.9999867986798782,
+        "std": 0.9999933993181546,
+        "abs_kurtosis": 118.52328656983867
+      },
+      {
+        "component": 3,
+        "variance": 0.9999867986798778,
+        "std": 0.9999933993181545,
+        "abs_kurtosis": 109.24402236161214
+      },
+      {
+        "component": 7,
+        "variance": 0.9999867986798643,
+        "std": 0.9999933993181477,
+        "abs_kurtosis": 82.11818940526528
+      },
+      {
+        "component": 16,
+        "variance": 0.9999867986798682,
+        "std": 0.9999933993181496,
+        "abs_kurtosis": 74.04404058430937
+      },
+      {
+        "component": 5,
+        "variance": 0.9999867986798621,
+        "std": 0.9999933993181466,
+        "abs_kurtosis": 63.94951074648371
+      },
+      {
+        "component": 14,
+        "variance": 0.9999867986798661,
+        "std": 0.9999933993181486,
+        "abs_kurtosis": 53.52091784962057
+      },
+      {
+        "component": 10,
+        "variance": 0.9999867986798645,
+        "std": 0.9999933993181478,
+        "abs_kurtosis": 30.04099094986848
+      },
+      {
+        "component": 6,
+        "variance": 0.9999867986798692,
+        "std": 0.9999933993181501,
+        "abs_kurtosis": 28.37994416387365
+      }
+    ]
+  },
+  "normalization_summary": {
+    "mean_abs_after_zscore": 2.021437595089992e-08,
+    "std_mean_after_zscore": 1.0,
+    "channel_means_shape": 128,
+    "channel_stds_shape": 128
+  },
+  "cebra_config": {
+    "output_dimension": 3,
+    "batch_size": 512,
+    "max_iterations": 1000,
+    "learning_rate": 0.0003,
+    "distance": "cosine",
+    "device": "cpu"
+  }
+}

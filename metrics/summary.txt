@@ -1,0 +1,7 @@
+Reference channel dropped: EEG VREF
+Matrix shape: (75375, 128)
+Main KNN accuracy: 1.000000
+Main goodness-of-fit: 0.8170099862168134
+Shuffled KNN accuracy: 0.504544
+Shuffled goodness-of-fit: -1.125419483225053e-06
+ICA was fitted separately for Listener and Speaker. No ICA components were excluded in the final executed run.
