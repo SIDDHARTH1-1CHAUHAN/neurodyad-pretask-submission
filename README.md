@@ -1,7 +1,7 @@
 # NeuroDyads Pre-task Submission
 
 Prepared by Siddharth Chauhan  
-Submission for ML4SCI GSoC 2026 — NeuroDyads pre-task
+Submission for ML4SCI GSoC 2026 - NeuroDyads pre-task
 
 This repository contains Siddharth Chauhan's test task materials and results for the NeuroDyads pre-task.
 
